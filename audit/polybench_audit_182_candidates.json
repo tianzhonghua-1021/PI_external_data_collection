@@ -1,0 +1,875 @@
+{
+  "dataset": "PolyBench v2",
+  "doi": "10.6084/m9.figshare.30917717.v2",
+  "rdkit_version": "2026.09.3",
+  "rules": "Canonical isomeric graph; same-size cyclic periodic oligomer graph (up to 12 repeats); stereochemistry-insensitive-only hits excluded for review. Non-two-port inputs checked only for direct graph identity.",
+  "counts": {
+    "no_match_in_screened_polybench": 162,
+    "overlap_exact_structure": 20
+  },
+  "benchmark": {
+    "Cohesive energy density.csv": {
+      "rows": 307,
+      "strings": 307,
+      "periodic_comparisons": 18
+    },
+    "Contact angle.csv": {
+      "rows": 255,
+      "strings": 255,
+      "periodic_comparisons": 8
+    },
+    "Crystallization temperature.csv": {
+      "rows": 456,
+      "strings": 456,
+      "periodic_comparisons": 13
+    },
+    "Density.csv": {
+      "rows": 1699,
+      "strings": 1699,
+      "periodic_comparisons": 93,
+      "not_linear_2port": 10
+    },
+    "Dielectric Constant_EPS.csv": {
+      "rows": 382,
+      "strings": 382
+    },
+    "Dielectric loss factor.csv": {
+      "rows": 279,
+      "strings": 279,
+      "periodic_comparisons": 7
+    },
+    "Dielectric loss tangent.csv": {
+      "rows": 238,
+      "strings": 238,
+      "periodic_comparisons": 9,
+      "not_linear_2port": 2
+    },
+    "Dynamic mechanical properties loss modulus.csv": {
+      "rows": 193,
+      "strings": 193,
+      "periodic_comparisons": 17,
+      "not_linear_2port": 1
+    },
+    "Dynamic mechanical properties loss tangent.csv": {
+      "rows": 300,
+      "strings": 300,
+      "periodic_comparisons": 18,
+      "not_linear_2port": 3
+    },
+    "Dynamic mechanical properties storage modulus.csv": {
+      "rows": 387,
+      "strings": 387,
+      "periodic_comparisons": 35,
+      "not_linear_2port": 4
+    },
+    "Electric conductivity.csv": {
+      "rows": 982,
+      "strings": 982,
+      "periodic_comparisons": 21,
+      "not_linear_2port": 14
+    },
+    "Electron Affinity_Eea.csv": {
+      "rows": 368,
+      "strings": 368
+    },
+    "Elongation at break.csv": {
+      "rows": 1113,
+      "strings": 1113,
+      "periodic_comparisons": 101,
+      "not_linear_2port": 8
+    },
+    "Gas diffusion coefficient.csv": {
+      "rows": 433,
+      "strings": 433,
+      "periodic_comparisons": 45,
+      "not_linear_2port": 2
+    },
+    "Gas permeability coefficient.csv": {
+      "rows": 711,
+      "strings": 711,
+      "periodic_comparisons": 58,
+      "not_linear_2port": 2
+    },
+    "Gas solubility coefficient.csv": {
+      "rows": 249,
+      "strings": 249,
+      "periodic_comparisons": 25,
+      "not_linear_2port": 1
+    },
+    "Glass transition temperature.csv": {
+      "rows": 8055,
+      "strings": 8055,
+      "periodic_comparisons": 348,
+      "not_linear_2port": 87
+    },
+    "Heat of fusion mol conversion.csv": {
+      "rows": 213,
+      "strings": 213,
+      "periodic_comparisons": 2
+    },
+    "Heat of fusion.csv": {
+      "rows": 588,
+      "strings": 588,
+      "periodic_comparisons": 15,
+      "not_linear_2port": 3
+    },
+    "Intrinsic viscosity.csv": {
+      "rows": 1936,
+      "strings": 1936,
+      "periodic_comparisons": 64,
+      "not_linear_2port": 6
+    },
+    "Ionization Energy_Ei.csv": {
+      "rows": 370,
+      "strings": 370
+    },
+    "Isothermal weight loss time.csv": {
+      "rows": 228,
+      "strings": 228,
+      "periodic_comparisons": 8,
+      "not_linear_2port": 10
+    },
+    "Lc phase transition temperature.csv": {
+      "rows": 941,
+      "strings": 941,
+      "periodic_comparisons": 38,
+      "not_linear_2port": 10
+    },
+    "Melting temperature.csv": {
+      "rows": 3796,
+      "strings": 3796,
+      "periodic_comparisons": 105,
+      "not_linear_2port": 18
+    },
+    "PCE_OPV_aug.csv": {
+      "rows": 1203,
+      "strings": 1203,
+      "not_linear_2port": 1203
+    },
+    "Refractive Index_Nc.csv": {
+      "rows": 382,
+      "strings": 382
+    },
+    "Softening temperature.csv": {
+      "rows": 763,
+      "strings": 763,
+      "periodic_comparisons": 17,
+      "not_linear_2port": 5
+    },
+    "Solubility parameter.csv": {
+      "rows": 316,
+      "strings": 316,
+      "periodic_comparisons": 21
+    },
+    "Specific heat capacity.csv": {
+      "rows": 207,
+      "strings": 207,
+      "periodic_comparisons": 3
+    },
+    "Specific volume.csv": {
+      "rows": 1699,
+      "strings": 1699,
+      "periodic_comparisons": 93,
+      "not_linear_2port": 10
+    },
+    "Surface tension.csv": {
+      "rows": 346,
+      "strings": 346,
+      "periodic_comparisons": 7,
+      "not_linear_2port": 1
+    },
+    "Tensile modulus.csv": {
+      "rows": 1034,
+      "strings": 1034,
+      "periodic_comparisons": 92,
+      "not_linear_2port": 6
+    },
+    "Tensile stress strength at break.csv": {
+      "rows": 1034,
+      "strings": 1034,
+      "periodic_comparisons": 97,
+      "not_linear_2port": 5
+    },
+    "Tensile stress strength at yield.csv": {
+      "rows": 253,
+      "strings": 253,
+      "periodic_comparisons": 24
+    },
+    "Thermal decomposition temperature.csv": {
+      "rows": 4898,
+      "strings": 4898,
+      "periodic_comparisons": 272,
+      "not_linear_2port": 65
+    },
+    "Volume resistivity.csv": {
+      "rows": 934,
+      "strings": 934,
+      "periodic_comparisons": 21,
+      "not_linear_2port": 14
+    },
+    "Water absorption.csv": {
+      "rows": 680,
+      "strings": 680,
+      "periodic_comparisons": 57,
+      "not_linear_2port": 2
+    },
+    "bandgap bulk_Egb.csv": {
+      "rows": 561,
+      "strings": 561
+    },
+    "bandgap chain_Egc.csv": {
+      "rows": 3380,
+      "strings": 3380,
+      "periodic_comparisons": 78
+    }
+  },
+  "benchmark_totals": {
+    "rows": 42169,
+    "strings": 42169,
+    "periodic_comparisons": 1830,
+    "not_linear_2port": 1492
+  },
+  "sorted_raw_csv_sha256": "ecb16e35389904f20d42ff3630765b40a7ae066a7dd508e721e94f5bcb7ac79b",
+  "matches": {
+    "PI-020": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7037,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4040,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-021": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7040,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4043,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-022": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7039,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4042,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-023": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7038,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4041,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-024": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7036,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4039,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-030": [
+      {
+        "task": "Elongation at break.csv",
+        "csv_line": 975,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 6961,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Tensile modulus.csv",
+        "csv_line": 897,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Tensile stress strength at break.csv",
+        "csv_line": 917,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 3950,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-031": [
+      {
+        "task": "Elongation at break.csv",
+        "csv_line": 976,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 6962,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Tensile modulus.csv",
+        "csv_line": 898,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Tensile stress strength at break.csv",
+        "csv_line": 918,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 3951,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-066": [
+      {
+        "task": "Intrinsic viscosity.csv",
+        "csv_line": 1631,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Softening temperature.csv",
+        "csv_line": 664,
+        "match": "periodic_exact"
+      }
+    ],
+    "PI-073": [
+      {
+        "task": "Density.csv",
+        "csv_line": 719,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Elongation at break.csv",
+        "csv_line": 220,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 1679,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Specific volume.csv",
+        "csv_line": 720,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Tensile modulus.csv",
+        "csv_line": 171,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 399,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Water absorption.csv",
+        "csv_line": 124,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "bandgap chain_Egc.csv",
+        "csv_line": 1073,
+        "match": "periodic_exact"
+      }
+    ],
+    "PI-101": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7093,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4106,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-102": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7094,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4107,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-103": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7095,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4108,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-104": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7096,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4109,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-109": [
+      {
+        "task": "Cohesive energy density.csv",
+        "csv_line": 184,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Density.csv",
+        "csv_line": 795,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Dielectric loss factor.csv",
+        "csv_line": 120,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Dielectric loss tangent.csv",
+        "csv_line": 119,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Dynamic mechanical properties loss modulus.csv",
+        "csv_line": 89,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Dynamic mechanical properties loss tangent.csv",
+        "csv_line": 113,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Dynamic mechanical properties storage modulus.csv",
+        "csv_line": 134,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Electric conductivity.csv",
+        "csv_line": 107,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Elongation at break.csv",
+        "csv_line": 267,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Gas diffusion coefficient.csv",
+        "csv_line": 148,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Gas permeability coefficient.csv",
+        "csv_line": 194,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Gas solubility coefficient.csv",
+        "csv_line": 82,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 1816,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Intrinsic viscosity.csv",
+        "csv_line": 831,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Melting temperature.csv",
+        "csv_line": 1840,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Softening temperature.csv",
+        "csv_line": 362,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Solubility parameter.csv",
+        "csv_line": 190,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Specific heat capacity.csv",
+        "csv_line": 133,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Specific volume.csv",
+        "csv_line": 796,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Tensile modulus.csv",
+        "csv_line": 215,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Tensile stress strength at break.csv",
+        "csv_line": 208,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Tensile stress strength at yield.csv",
+        "csv_line": 99,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 469,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Volume resistivity.csv",
+        "csv_line": 108,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "bandgap chain_Egc.csv",
+        "csv_line": 1123,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-113": [
+      {
+        "task": "Cohesive energy density.csv",
+        "csv_line": 275,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Density.csv",
+        "csv_line": 1408,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Gas diffusion coefficient.csv",
+        "csv_line": 311,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Gas permeability coefficient.csv",
+        "csv_line": 476,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Gas solubility coefficient.csv",
+        "csv_line": 189,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 5734,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Solubility parameter.csv",
+        "csv_line": 281,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Specific volume.csv",
+        "csv_line": 1408,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 3008,
+        "match": "periodic_exact"
+      }
+    ],
+    "PI-114": [
+      {
+        "task": "Density.csv",
+        "csv_line": 1459,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Gas permeability coefficient.csv",
+        "csv_line": 525,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 6062,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Specific volume.csv",
+        "csv_line": 1459,
+        "match": "periodic_exact"
+      }
+    ],
+    "PI-115": [
+      {
+        "task": "Electric conductivity.csv",
+        "csv_line": 641,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Gas permeability coefficient.csv",
+        "csv_line": 473,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 5732,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 3006,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Volume resistivity.csv",
+        "csv_line": 620,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Water absorption.csv",
+        "csv_line": 433,
+        "match": "periodic_exact"
+      }
+    ],
+    "PI-117": [
+      {
+        "task": "Cohesive energy density.csv",
+        "csv_line": 195,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Density.csv",
+        "csv_line": 822,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Dielectric loss tangent.csv",
+        "csv_line": 129,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Dynamic mechanical properties loss modulus.csv",
+        "csv_line": 90,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Dynamic mechanical properties storage modulus.csv",
+        "csv_line": 137,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Elongation at break.csv",
+        "csv_line": 282,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Gas diffusion coefficient.csv",
+        "csv_line": 152,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Gas permeability coefficient.csv",
+        "csv_line": 203,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Gas solubility coefficient.csv",
+        "csv_line": 84,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 1889,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Solubility parameter.csv",
+        "csv_line": 201,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Specific volume.csv",
+        "csv_line": 823,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Tensile modulus.csv",
+        "csv_line": 229,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Tensile stress strength at break.csv",
+        "csv_line": 223,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 532,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Water absorption.csv",
+        "csv_line": 177,
+        "match": "periodic_exact"
+      }
+    ],
+    "PI-119": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 5992,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Intrinsic viscosity.csv",
+        "csv_line": 1664,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 3203,
+        "match": "periodic_exact"
+      }
+    ],
+    "PI-160": [
+      {
+        "task": "Cohesive energy density.csv",
+        "csv_line": 199,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Density.csv",
+        "csv_line": 826,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Dynamic mechanical properties loss modulus.csv",
+        "csv_line": 92,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Dynamic mechanical properties loss tangent.csv",
+        "csv_line": 117,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Dynamic mechanical properties storage modulus.csv",
+        "csv_line": 139,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Electric conductivity.csv",
+        "csv_line": 111,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Elongation at break.csv",
+        "csv_line": 284,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Gas diffusion coefficient.csv",
+        "csv_line": 156,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Gas permeability coefficient.csv",
+        "csv_line": 207,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Gas solubility coefficient.csv",
+        "csv_line": 88,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 1893,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Solubility parameter.csv",
+        "csv_line": 205,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Specific heat capacity.csv",
+        "csv_line": 134,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Specific volume.csv",
+        "csv_line": 827,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Surface tension.csv",
+        "csv_line": 168,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Tensile modulus.csv",
+        "csv_line": 231,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Tensile stress strength at break.csv",
+        "csv_line": 225,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 535,
+        "match": "periodic_exact"
+      },
+      {
+        "task": "Volume resistivity.csv",
+        "csv_line": 112,
+        "match": "periodic_exact"
+      }
+    ]
+  }
+}
