@@ -1,0 +1,630 @@
+{
+  "dataset": "PolyBench v2",
+  "doi": "10.6084/m9.figshare.30917717.v2",
+  "rdkit_version": "2026.09.3",
+  "rules": "Canonical isomeric graph; same-size cyclic periodic oligomer graph (up to 12 repeats); stereochemistry-insensitive-only hits excluded for review. Non-two-port inputs checked only for direct graph identity.",
+  "counts": {
+    "no_match_in_screened_polybench": 16,
+    "overlap_exact_structure": 9
+  },
+  "benchmark": {
+    "Cohesive energy density.csv": {
+      "rows": 307,
+      "strings": 307,
+      "periodic_comparisons": 1
+    },
+    "Contact angle.csv": {
+      "rows": 255,
+      "strings": 255
+    },
+    "Crystallization temperature.csv": {
+      "rows": 456,
+      "strings": 456,
+      "periodic_comparisons": 6
+    },
+    "Density.csv": {
+      "rows": 1699,
+      "strings": 1699,
+      "periodic_comparisons": 10,
+      "not_linear_2port": 10
+    },
+    "Dielectric Constant_EPS.csv": {
+      "rows": 382,
+      "strings": 382
+    },
+    "Dielectric loss factor.csv": {
+      "rows": 279,
+      "strings": 279
+    },
+    "Dielectric loss tangent.csv": {
+      "rows": 238,
+      "strings": 238,
+      "periodic_comparisons": 3,
+      "not_linear_2port": 2
+    },
+    "Dynamic mechanical properties loss modulus.csv": {
+      "rows": 193,
+      "strings": 193,
+      "periodic_comparisons": 1,
+      "not_linear_2port": 1
+    },
+    "Dynamic mechanical properties loss tangent.csv": {
+      "rows": 300,
+      "strings": 300,
+      "periodic_comparisons": 2,
+      "not_linear_2port": 3
+    },
+    "Dynamic mechanical properties storage modulus.csv": {
+      "rows": 387,
+      "strings": 387,
+      "periodic_comparisons": 3,
+      "not_linear_2port": 4
+    },
+    "Electric conductivity.csv": {
+      "rows": 982,
+      "strings": 982,
+      "periodic_comparisons": 2,
+      "not_linear_2port": 14
+    },
+    "Electron Affinity_Eea.csv": {
+      "rows": 368,
+      "strings": 368
+    },
+    "Elongation at break.csv": {
+      "rows": 1113,
+      "strings": 1113,
+      "periodic_comparisons": 15,
+      "not_linear_2port": 8
+    },
+    "Gas diffusion coefficient.csv": {
+      "rows": 433,
+      "strings": 433,
+      "periodic_comparisons": 1,
+      "not_linear_2port": 2
+    },
+    "Gas permeability coefficient.csv": {
+      "rows": 711,
+      "strings": 711,
+      "periodic_comparisons": 2,
+      "not_linear_2port": 2
+    },
+    "Gas solubility coefficient.csv": {
+      "rows": 249,
+      "strings": 249,
+      "not_linear_2port": 1
+    },
+    "Glass transition temperature.csv": {
+      "rows": 8055,
+      "strings": 8055,
+      "periodic_comparisons": 47,
+      "not_linear_2port": 87
+    },
+    "Heat of fusion mol conversion.csv": {
+      "rows": 213,
+      "strings": 213,
+      "periodic_comparisons": 3
+    },
+    "Heat of fusion.csv": {
+      "rows": 588,
+      "strings": 588,
+      "periodic_comparisons": 13,
+      "not_linear_2port": 3
+    },
+    "Intrinsic viscosity.csv": {
+      "rows": 1936,
+      "strings": 1936,
+      "periodic_comparisons": 6,
+      "not_linear_2port": 6
+    },
+    "Ionization Energy_Ei.csv": {
+      "rows": 370,
+      "strings": 370
+    },
+    "Isothermal weight loss time.csv": {
+      "rows": 228,
+      "strings": 228,
+      "periodic_comparisons": 4,
+      "not_linear_2port": 10
+    },
+    "Lc phase transition temperature.csv": {
+      "rows": 941,
+      "strings": 941,
+      "periodic_comparisons": 5,
+      "not_linear_2port": 10
+    },
+    "Melting temperature.csv": {
+      "rows": 3796,
+      "strings": 3796,
+      "periodic_comparisons": 38,
+      "not_linear_2port": 18
+    },
+    "PCE_OPV_aug.csv": {
+      "rows": 1203,
+      "strings": 1203,
+      "not_linear_2port": 1203
+    },
+    "Refractive Index_Nc.csv": {
+      "rows": 382,
+      "strings": 382
+    },
+    "Softening temperature.csv": {
+      "rows": 763,
+      "strings": 763,
+      "not_linear_2port": 5
+    },
+    "Solubility parameter.csv": {
+      "rows": 316,
+      "strings": 316,
+      "periodic_comparisons": 2
+    },
+    "Specific heat capacity.csv": {
+      "rows": 207,
+      "strings": 207
+    },
+    "Specific volume.csv": {
+      "rows": 1699,
+      "strings": 1699,
+      "periodic_comparisons": 10,
+      "not_linear_2port": 10
+    },
+    "Surface tension.csv": {
+      "rows": 346,
+      "strings": 346,
+      "not_linear_2port": 1,
+      "periodic_comparisons": 4
+    },
+    "Tensile modulus.csv": {
+      "rows": 1034,
+      "strings": 1034,
+      "periodic_comparisons": 17,
+      "not_linear_2port": 6
+    },
+    "Tensile stress strength at break.csv": {
+      "rows": 1034,
+      "strings": 1034,
+      "periodic_comparisons": 14,
+      "not_linear_2port": 5
+    },
+    "Tensile stress strength at yield.csv": {
+      "rows": 253,
+      "strings": 253,
+      "periodic_comparisons": 8
+    },
+    "Thermal decomposition temperature.csv": {
+      "rows": 4898,
+      "strings": 4898,
+      "periodic_comparisons": 38,
+      "not_linear_2port": 65
+    },
+    "Volume resistivity.csv": {
+      "rows": 934,
+      "strings": 934,
+      "periodic_comparisons": 2,
+      "not_linear_2port": 14
+    },
+    "Water absorption.csv": {
+      "rows": 680,
+      "strings": 680,
+      "periodic_comparisons": 2,
+      "not_linear_2port": 2
+    },
+    "bandgap bulk_Egb.csv": {
+      "rows": 561,
+      "strings": 561
+    },
+    "bandgap chain_Egc.csv": {
+      "rows": 3380,
+      "strings": 3380,
+      "periodic_comparisons": 10
+    }
+  },
+  "benchmark_totals": {
+    "rows": 42169,
+    "strings": 42169,
+    "periodic_comparisons": 269,
+    "not_linear_2port": 1492
+  },
+  "sorted_raw_csv_sha256": "ecb16e35389904f20d42ff3630765b40a7ae066a7dd508e721e94f5bcb7ac79b",
+  "matches": {
+    "PI-240": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7093,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4106,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-241": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7094,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4107,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-242": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7095,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4108,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-243": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7096,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4109,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-248": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7040,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4043,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-249": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7039,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4042,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-250": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7038,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4041,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-251": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7037,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4040,
+        "match": "canonical_exact"
+      }
+    ],
+    "PI-252": [
+      {
+        "task": "Glass transition temperature.csv",
+        "csv_line": 7036,
+        "match": "canonical_exact"
+      },
+      {
+        "task": "Thermal decomposition temperature.csv",
+        "csv_line": 4039,
+        "match": "canonical_exact"
+      }
+    ]
+  },
+  "final_records": 200,
+  "added_records": [
+    {
+      "sample_id": "PI-233",
+      "source_sample": "PAI-1",
+      "dianhydride": "DIDA (diimide-diacid; alternative route, no dianhydride)",
+      "diamine": "p-phenylenediamine",
+      "tg_c": "269",
+      "ri": "1.7377",
+      "ri_wavelength_nm": "632.8",
+      "doi": "10.1002/app.36363",
+      "source_locator": "Schemes 1–2; Tables IV–V"
+    },
+    {
+      "sample_id": "PI-234",
+      "source_sample": "PAI-2",
+      "dianhydride": "DIDA (diimide-diacid; alternative route, no dianhydride)",
+      "diamine": "m-phenylenediamine",
+      "tg_c": "250",
+      "ri": "1.736",
+      "ri_wavelength_nm": "632.8",
+      "doi": "10.1002/app.36363",
+      "source_locator": "Schemes 1–2; Tables IV–V"
+    },
+    {
+      "sample_id": "PI-235",
+      "source_sample": "PAI-3",
+      "dianhydride": "DIDA (diimide-diacid; alternative route, no dianhydride)",
+      "diamine": "2,6-diaminopyridine",
+      "tg_c": "255",
+      "ri": "1.7421",
+      "ri_wavelength_nm": "632.8",
+      "doi": "10.1002/app.36363",
+      "source_locator": "Schemes 1–2; Tables IV–V"
+    },
+    {
+      "sample_id": "PI-236",
+      "source_sample": "PAI-4",
+      "dianhydride": "DIDA (diimide-diacid; alternative route, no dianhydride)",
+      "diamine": "4,4′-oxydianiline",
+      "tg_c": "233",
+      "ri": "1.7329",
+      "ri_wavelength_nm": "632.8",
+      "doi": "10.1002/app.36363",
+      "source_locator": "Schemes 1–2; Tables IV–V"
+    },
+    {
+      "sample_id": "PI-237",
+      "source_sample": "PAI-5",
+      "dianhydride": "DIDA (diimide-diacid; alternative route, no dianhydride)",
+      "diamine": "4,4′-diaminodiphenyl sulfone",
+      "tg_c": "261",
+      "ri": "1.7509",
+      "ri_wavelength_nm": "632.8",
+      "doi": "10.1002/app.36363",
+      "source_locator": "Schemes 1–2; Tables IV–V"
+    },
+    {
+      "sample_id": "PI-238",
+      "source_sample": "ISS-HMDA",
+      "dianhydride": "ISSDA (isosorbide bis(trimellitate anhydride))",
+      "diamine": "1,6-diaminohexane",
+      "tg_c": "152",
+      "ri": "1.5657",
+      "ri_wavelength_nm": "1310",
+      "doi": "10.2494/photopolymer.37.507",
+      "source_locator": "Fig. 1; Scheme 1; Tables 2 and 4"
+    },
+    {
+      "sample_id": "PI-239",
+      "source_sample": "ISS-OMDA",
+      "dianhydride": "ISSDA (isosorbide bis(trimellitate anhydride))",
+      "diamine": "1,8-diaminooctane",
+      "tg_c": "132",
+      "ri": "1.5603",
+      "ri_wavelength_nm": "1310",
+      "doi": "10.2494/photopolymer.37.507",
+      "source_locator": "Fig. 1; Scheme 1; Tables 2 and 4"
+    },
+    {
+      "sample_id": "PI-253",
+      "source_sample": "PI-1",
+      "dianhydride": "3SDEA",
+      "diamine": "BTTA",
+      "tg_c": "212",
+      "ri": "1.7692",
+      "ri_wavelength_nm": "633",
+      "doi": "10.1021/ma800982x",
+      "source_locator": "Schemes 1–2, Tables 1–3 and Optical Properties"
+    },
+    {
+      "sample_id": "PI-254",
+      "source_sample": "PI-3",
+      "dianhydride": "FPSP",
+      "diamine": "BTTA",
+      "tg_c": "266",
+      "ri": "1.7422",
+      "ri_wavelength_nm": "633",
+      "doi": "10.1021/ma800982x",
+      "source_locator": "Schemes 1–2, Tables 1–3 and Optical Properties"
+    },
+    {
+      "sample_id": "PI-255",
+      "source_sample": "PI-1",
+      "dianhydride": "pDPSDA",
+      "diamine": "3SDA",
+      "tg_c": "208",
+      "ri": "1.7319",
+      "ri_wavelength_nm": "632.8",
+      "doi": "10.1295/polymj.PJ200866",
+      "source_locator": "Scheme 2, Tables II–III"
+    }
+  ],
+  "base_records": 190,
+  "base_audit": "audit/polybench_audit_190_records.json",
+  "corrections_existing_rows": {
+    "PI-136": {
+      "old_psmiles": "*c1ccc(Sc2ccc(Sc3ccc(Sc4ccc(N5C(=O)C6CC7C(=O)N(*)C(=O)CC7C6C5=O)cc4)cc3)cc2)cc1",
+      "corrected_psmiles": "*c1ccc(Sc2ccc(Sc3ccc(Sc4ccc(N5C(=O)CC6C7CC(C(=O)N(*)C7=O)C6C5=O)cc4)cc3)cc2)cc1",
+      "source": "Original Fig. 2 and TCAAH CAS 6053-46-9 connectivity, PubChem CID 22239650 / TCI C3110. Same specimens, not counted as new."
+    },
+    "PI-137": {
+      "old_psmiles": "*c1ccc(Sc2ccc3c(c2)Sc2ccc(Sc4ccc(N5C(=O)C6CC7C(=O)N(*)C(=O)CC7C6C5=O)cc4)cc2S3)cc1",
+      "corrected_psmiles": "*c1ccc(Sc2ccc3c(c2)Sc2ccc(Sc4ccc(N5C(=O)CC6C7CC(C(=O)N(*)C7=O)C6C5=O)cc4)cc2S3)cc1",
+      "source": "Original Fig. 2 and TCAAH CAS 6053-46-9 connectivity, PubChem CID 22239650 / TCI C3110. Same specimens, not counted as new."
+    }
+  },
+  "benchmark_table_count": 39,
+  "benchmark_property_rows": 42169,
+  "dataset_file": "polyimide_external_validation_polybench_no_match_200.csv",
+  "dataset_sha256": "35778ea8aa488c60a8185d246f2eeb341a64b5141d377f982eba62e74158c6c6",
+  "within_dataset_unique_stereospecific_periodic_keys": 200,
+  "within_dataset_unique_connectivity_only_periodic_keys": 195,
+  "unselected_candidate_details": [
+    {
+      "sample_id": "PI-240",
+      "source_sample": "PI-1",
+      "dianhydride": "3SDEA",
+      "diamine": "APST",
+      "doi": "10.1021/ma902013y",
+      "polybench_overlap_status": "overlap_exact_structure",
+      "polybench_exact_tasks": "Glass transition temperature.csv | Thermal decomposition temperature.csv",
+      "polybench_stereo_review_tasks": "",
+      "polybench_periodic_graph_review_tasks": ""
+    },
+    {
+      "sample_id": "PI-241",
+      "source_sample": "PI-2",
+      "dianhydride": "ODPA",
+      "diamine": "APST",
+      "doi": "10.1021/ma902013y",
+      "polybench_overlap_status": "overlap_exact_structure",
+      "polybench_exact_tasks": "Glass transition temperature.csv | Thermal decomposition temperature.csv",
+      "polybench_stereo_review_tasks": "",
+      "polybench_periodic_graph_review_tasks": ""
+    },
+    {
+      "sample_id": "PI-242",
+      "source_sample": "PI-3",
+      "dianhydride": "3SDEA",
+      "diamine": "APSTT",
+      "doi": "10.1021/ma902013y",
+      "polybench_overlap_status": "overlap_exact_structure",
+      "polybench_exact_tasks": "Glass transition temperature.csv | Thermal decomposition temperature.csv",
+      "polybench_stereo_review_tasks": "",
+      "polybench_periodic_graph_review_tasks": ""
+    },
+    {
+      "sample_id": "PI-243",
+      "source_sample": "PI-4",
+      "dianhydride": "ODPA",
+      "diamine": "APSTT",
+      "doi": "10.1021/ma902013y",
+      "polybench_overlap_status": "overlap_exact_structure",
+      "polybench_exact_tasks": "Glass transition temperature.csv | Thermal decomposition temperature.csv",
+      "polybench_stereo_review_tasks": "",
+      "polybench_periodic_graph_review_tasks": ""
+    },
+    {
+      "sample_id": "PI-248",
+      "source_sample": "PI-1",
+      "dianhydride": "sBPDA",
+      "diamine": "3SDA",
+      "doi": "10.1002/pola.22308",
+      "polybench_overlap_status": "overlap_exact_structure",
+      "polybench_exact_tasks": "Glass transition temperature.csv | Thermal decomposition temperature.csv",
+      "polybench_stereo_review_tasks": "",
+      "polybench_periodic_graph_review_tasks": ""
+    },
+    {
+      "sample_id": "PI-249",
+      "source_sample": "PI-2",
+      "dianhydride": "aBPDA",
+      "diamine": "3SDA",
+      "doi": "10.1002/pola.22308",
+      "polybench_overlap_status": "overlap_exact_structure",
+      "polybench_exact_tasks": "Glass transition temperature.csv | Thermal decomposition temperature.csv",
+      "polybench_stereo_review_tasks": "",
+      "polybench_periodic_graph_review_tasks": ""
+    },
+    {
+      "sample_id": "PI-250",
+      "source_sample": "PI-3",
+      "dianhydride": "ODPA",
+      "diamine": "3SDA",
+      "doi": "10.1002/pola.22308",
+      "polybench_overlap_status": "overlap_exact_structure",
+      "polybench_exact_tasks": "Glass transition temperature.csv | Thermal decomposition temperature.csv",
+      "polybench_stereo_review_tasks": "",
+      "polybench_periodic_graph_review_tasks": ""
+    },
+    {
+      "sample_id": "PI-251",
+      "source_sample": "PI-4",
+      "dianhydride": "3SDEA",
+      "diamine": "3SDA",
+      "doi": "10.1002/pola.22308",
+      "polybench_overlap_status": "overlap_exact_structure",
+      "polybench_exact_tasks": "Glass transition temperature.csv | Thermal decomposition temperature.csv",
+      "polybench_stereo_review_tasks": "",
+      "polybench_periodic_graph_review_tasks": ""
+    },
+    {
+      "sample_id": "PI-252",
+      "source_sample": "PI-4′",
+      "dianhydride": "3SDEA",
+      "diamine": "2SPDA",
+      "doi": "10.1002/pola.22308",
+      "polybench_overlap_status": "overlap_exact_structure",
+      "polybench_exact_tasks": "Glass transition temperature.csv | Thermal decomposition temperature.csv",
+      "polybench_stereo_review_tasks": "",
+      "polybench_periodic_graph_review_tasks": ""
+    },
+    {
+      "sample_id": "PI-256",
+      "source_sample": "PI-2",
+      "dianhydride": "pDPSDA",
+      "diamine": "BADPS",
+      "doi": "10.1295/polymj.PJ200866",
+      "polybench_overlap_status": "no_match_in_screened_polybench",
+      "polybench_exact_tasks": "",
+      "polybench_stereo_review_tasks": "",
+      "polybench_periodic_graph_review_tasks": ""
+    },
+    {
+      "sample_id": "PI-257",
+      "source_sample": "PI-3",
+      "dianhydride": "pDPSDA",
+      "diamine": "APTT",
+      "doi": "10.1295/polymj.PJ200866",
+      "polybench_overlap_status": "no_match_in_screened_polybench",
+      "polybench_exact_tasks": "",
+      "polybench_stereo_review_tasks": "",
+      "polybench_periodic_graph_review_tasks": ""
+    },
+    {
+      "sample_id": "PI-246",
+      "source_sample": "4a–BAB",
+      "dianhydride": "BSDA (4a)",
+      "diamine": "1,3-bis(4-aminophenoxy)benzene",
+      "doi": "10.2494/photopolymer.13.327",
+      "polybench_overlap_status": "no_match_in_screened_polybench",
+      "polybench_exact_tasks": "",
+      "polybench_stereo_review_tasks": "",
+      "polybench_periodic_graph_review_tasks": ""
+    },
+    {
+      "sample_id": "PI-247",
+      "source_sample": "PI(DNDAdx–BAB)",
+      "dianhydride": "DNDAdx",
+      "diamine": "1,3-bis(4-aminophenoxy)benzene",
+      "doi": "10.1021/ma9903862",
+      "polybench_overlap_status": "no_match_in_screened_polybench",
+      "polybench_exact_tasks": "",
+      "polybench_stereo_review_tasks": "",
+      "polybench_periodic_graph_review_tasks": ""
+    }
+  ],
+  "final_full_dataset_recheck": {
+    "counts": {
+      "no_match_in_screened_polybench": 200
+    },
+    "rules": "Canonical isomeric graph; same-size cyclic periodic oligomer graph (up to 12 repeats); stereochemistry-insensitive-only hits excluded for review. Non-two-port inputs checked only for direct graph identity.",
+    "rdkit_version": "2026.09.3",
+    "sorted_raw_csv_sha256": "ecb16e35389904f20d42ff3630765b40a7ae066a7dd508e721e94f5bcb7ac79b",
+    "benchmark_totals": {
+      "rows": 42169,
+      "strings": 42169,
+      "periodic_comparisons": 1812,
+      "not_linear_2port": 1492
+    }
+  }
+}
