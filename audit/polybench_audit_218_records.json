@@ -1,0 +1,237 @@
+{
+  "dataset": "PolyBench v2",
+  "doi": "10.6084/m9.figshare.30917717.v2",
+  "rdkit_version": "2026.09.3",
+  "rules": "Canonical isomeric graph; same-size cyclic periodic oligomer graph (up to 12 repeats); stereochemistry-insensitive-only hits excluded for review. Non-two-port inputs checked only for direct graph identity.",
+  "counts": {
+    "no_match_in_screened_polybench": 218
+  },
+  "benchmark": {
+    "Cohesive energy density.csv": {
+      "rows": 307,
+      "strings": 307,
+      "periodic_comparisons": 17
+    },
+    "Contact angle.csv": {
+      "rows": 255,
+      "strings": 255,
+      "periodic_comparisons": 8
+    },
+    "Crystallization temperature.csv": {
+      "rows": 456,
+      "strings": 456,
+      "periodic_comparisons": 20
+    },
+    "Density.csv": {
+      "rows": 1699,
+      "strings": 1699,
+      "periodic_comparisons": 98,
+      "not_linear_2port": 10
+    },
+    "Dielectric Constant_EPS.csv": {
+      "rows": 382,
+      "strings": 382
+    },
+    "Dielectric loss factor.csv": {
+      "rows": 279,
+      "strings": 279,
+      "periodic_comparisons": 6
+    },
+    "Dielectric loss tangent.csv": {
+      "rows": 238,
+      "strings": 238,
+      "periodic_comparisons": 16,
+      "not_linear_2port": 2
+    },
+    "Dynamic mechanical properties loss modulus.csv": {
+      "rows": 193,
+      "strings": 193,
+      "periodic_comparisons": 10,
+      "not_linear_2port": 1
+    },
+    "Dynamic mechanical properties loss tangent.csv": {
+      "rows": 300,
+      "strings": 300,
+      "periodic_comparisons": 15,
+      "not_linear_2port": 3
+    },
+    "Dynamic mechanical properties storage modulus.csv": {
+      "rows": 387,
+      "strings": 387,
+      "periodic_comparisons": 30,
+      "not_linear_2port": 4
+    },
+    "Electric conductivity.csv": {
+      "rows": 982,
+      "strings": 982,
+      "periodic_comparisons": 25,
+      "not_linear_2port": 14
+    },
+    "Electron Affinity_Eea.csv": {
+      "rows": 368,
+      "strings": 368
+    },
+    "Elongation at break.csv": {
+      "rows": 1113,
+      "strings": 1113,
+      "periodic_comparisons": 100,
+      "not_linear_2port": 8
+    },
+    "Gas diffusion coefficient.csv": {
+      "rows": 433,
+      "strings": 433,
+      "periodic_comparisons": 39,
+      "not_linear_2port": 2
+    },
+    "Gas permeability coefficient.csv": {
+      "rows": 711,
+      "strings": 711,
+      "periodic_comparisons": 54,
+      "not_linear_2port": 2
+    },
+    "Gas solubility coefficient.csv": {
+      "rows": 249,
+      "strings": 249,
+      "periodic_comparisons": 26,
+      "not_linear_2port": 1
+    },
+    "Glass transition temperature.csv": {
+      "rows": 8055,
+      "strings": 8055,
+      "periodic_comparisons": 367,
+      "not_linear_2port": 87
+    },
+    "Heat of fusion mol conversion.csv": {
+      "rows": 213,
+      "strings": 213,
+      "periodic_comparisons": 6
+    },
+    "Heat of fusion.csv": {
+      "rows": 588,
+      "strings": 588,
+      "periodic_comparisons": 29,
+      "not_linear_2port": 3
+    },
+    "Intrinsic viscosity.csv": {
+      "rows": 1936,
+      "strings": 1936,
+      "periodic_comparisons": 76,
+      "not_linear_2port": 6
+    },
+    "Ionization Energy_Ei.csv": {
+      "rows": 370,
+      "strings": 370
+    },
+    "Isothermal weight loss time.csv": {
+      "rows": 228,
+      "strings": 228,
+      "periodic_comparisons": 17,
+      "not_linear_2port": 10
+    },
+    "Lc phase transition temperature.csv": {
+      "rows": 941,
+      "strings": 941,
+      "periodic_comparisons": 47,
+      "not_linear_2port": 10
+    },
+    "Melting temperature.csv": {
+      "rows": 3796,
+      "strings": 3796,
+      "periodic_comparisons": 156,
+      "not_linear_2port": 18
+    },
+    "PCE_OPV_aug.csv": {
+      "rows": 1203,
+      "strings": 1203,
+      "not_linear_2port": 1203
+    },
+    "Refractive Index_Nc.csv": {
+      "rows": 382,
+      "strings": 382
+    },
+    "Softening temperature.csv": {
+      "rows": 763,
+      "strings": 763,
+      "periodic_comparisons": 12,
+      "not_linear_2port": 5
+    },
+    "Solubility parameter.csv": {
+      "rows": 316,
+      "strings": 316,
+      "periodic_comparisons": 23
+    },
+    "Specific heat capacity.csv": {
+      "rows": 207,
+      "strings": 207,
+      "periodic_comparisons": 2
+    },
+    "Specific volume.csv": {
+      "rows": 1699,
+      "strings": 1699,
+      "periodic_comparisons": 98,
+      "not_linear_2port": 10
+    },
+    "Surface tension.csv": {
+      "rows": 346,
+      "strings": 346,
+      "periodic_comparisons": 11,
+      "not_linear_2port": 1
+    },
+    "Tensile modulus.csv": {
+      "rows": 1034,
+      "strings": 1034,
+      "periodic_comparisons": 94,
+      "not_linear_2port": 6
+    },
+    "Tensile stress strength at break.csv": {
+      "rows": 1034,
+      "strings": 1034,
+      "periodic_comparisons": 93,
+      "not_linear_2port": 5
+    },
+    "Tensile stress strength at yield.csv": {
+      "rows": 253,
+      "strings": 253,
+      "periodic_comparisons": 27
+    },
+    "Thermal decomposition temperature.csv": {
+      "rows": 4898,
+      "strings": 4898,
+      "periodic_comparisons": 295,
+      "not_linear_2port": 65
+    },
+    "Volume resistivity.csv": {
+      "rows": 934,
+      "strings": 934,
+      "periodic_comparisons": 24,
+      "not_linear_2port": 14
+    },
+    "Water absorption.csv": {
+      "rows": 680,
+      "strings": 680,
+      "periodic_comparisons": 53,
+      "not_linear_2port": 2
+    },
+    "bandgap bulk_Egb.csv": {
+      "rows": 561,
+      "strings": 561
+    },
+    "bandgap chain_Egc.csv": {
+      "rows": 3380,
+      "strings": 3380,
+      "periodic_comparisons": 88
+    }
+  },
+  "benchmark_totals": {
+    "rows": 42169,
+    "strings": 42169,
+    "periodic_comparisons": 1982,
+    "not_linear_2port": 1492
+  },
+  "sorted_raw_csv_sha256": "ecb16e35389904f20d42ff3630765b40a7ae066a7dd508e721e94f5bcb7ac79b",
+  "matches": {},
+  "published_rows": 218,
+  "new_accepted_ids": [
+    "PI-281"
+  ]
+}
